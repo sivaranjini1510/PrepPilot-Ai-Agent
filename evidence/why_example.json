@@ -1,0 +1,1020 @@
+{
+  "message_id": 36,
+  "stage": "Diagnose",
+  "applied": [
+    {
+      "rule_id": 1,
+      "rule": "examples:more",
+      "behaviour": "added worked examples",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "feedback_id": 1,
+          "session_id": 1,
+          "tags": [
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 2,
+          "session_id": 1,
+          "tags": [
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 3,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 4,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 5,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 6,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 7,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 8,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 9,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 10,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 11,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 12,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 13,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 14,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 15,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 16,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 17,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 18,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 19,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 20,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 21,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 22,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 23,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 24,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 25,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        }
+      ],
+      "narrative": "I added worked examples because you told me (session 1: need_examples x5), and 20 later thumbs-up/down confirmed it."
+    },
+    {
+      "rule_id": 2,
+      "rule": "difficulty:harder",
+      "behaviour": "raised the difficulty",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "feedback_id": 1,
+          "session_id": 1,
+          "tags": [
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 2,
+          "session_id": 1,
+          "tags": [
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 3,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 4,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 5,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 6,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 7,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 8,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 9,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 10,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 11,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 12,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 13,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 14,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 15,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 16,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 17,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 18,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 19,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 20,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 21,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 22,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 23,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 24,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 25,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        }
+      ],
+      "narrative": "I raised the difficulty because you told me (session 1: too_basic x5), and 20 later thumbs-up/down confirmed it."
+    },
+    {
+      "rule_id": 3,
+      "rule": "tone:casual",
+      "behaviour": "used a casual tone",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "feedback_id": 1,
+          "session_id": 1,
+          "tags": [
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 2,
+          "session_id": 1,
+          "tags": [
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 3,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 4,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 5,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 6,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 7,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 8,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 9,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 10,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 11,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 12,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 13,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 14,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 15,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 16,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 17,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 18,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 19,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 20,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 21,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 22,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 23,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 24,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 25,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        }
+      ],
+      "narrative": "I used a casual tone because you told me (session 1: too_formal x5), and 20 later thumbs-up/down confirmed it."
+    },
+    {
+      "rule_id": 4,
+      "rule": "format:quiz_first",
+      "behaviour": "opened with a quiz",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "feedback_id": 1,
+          "session_id": 1,
+          "tags": [
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 2,
+          "session_id": 1,
+          "tags": [
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 3,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 4,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 5,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 6,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 7,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 8,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 9,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 10,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 11,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 12,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 13,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 14,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 15,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 16,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 17,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 18,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 19,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 20,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 21,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 22,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 23,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 24,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 25,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        }
+      ],
+      "narrative": "I opened with a quiz because you told me (session 1: \"I'd rather be quizzed first, then explained.\" x5), and 20 later thumbs-up/down confirmed it."
+    },
+    {
+      "rule_id": 5,
+      "rule": "length:short",
+      "behaviour": "kept the answer short",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "feedback_id": 3,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 4,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 5,
+          "session_id": 1,
+          "tags": [
+            "too_long",
+            "need_examples",
+            "too_basic",
+            "too_formal"
+          ],
+          "text": "I'd rather be quizzed first, then explained.",
+          "thumb": -1
+        },
+        {
+          "feedback_id": 6,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 7,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 8,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 9,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 10,
+          "session_id": 2,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 11,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 12,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 13,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 14,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 15,
+          "session_id": 3,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 16,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 17,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 18,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 19,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 20,
+          "session_id": 4,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 21,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 22,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 23,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 24,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        },
+        {
+          "feedback_id": 25,
+          "session_id": 5,
+          "tags": [],
+          "text": "",
+          "thumb": 1
+        }
+      ],
+      "narrative": "I kept the answer short because you told me (session 1: too_long x3), and 20 later thumbs-up/down confirmed it."
+    }
+  ],
+  "summary": "I added worked examples because you told me (session 1: need_examples x5), and 20 later thumbs-up/down confirmed it. I raised the difficulty because you told me (session 1: too_basic x5), and 20 later thumbs-up/down confirmed it. I used a casual tone because you told me (session 1: too_formal x5), and 20 later thumbs-up/down confirmed it. I opened with a quiz because you told me (session 1: \"I'd rather be quizzed first, then explained.\" x5), and 20 later thumbs-up/down confirmed it. I kept the answer short because you told me (session 1: too_long x3), and 20 later thumbs-up/down confirmed it."
+}

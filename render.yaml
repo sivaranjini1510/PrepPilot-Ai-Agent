@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: preppilot
+    runtime: docker
+    plan: starter
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /_stcore/health
+    disk:
+      name: preppilot-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PREPPILOT_DB
+        value: /var/data/preppilot.db
+      - key: LLM_PROVIDER
+        value: mock
