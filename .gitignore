@@ -17,3 +17,7 @@ htmlcov/
 .streamlit/secrets.toml
 Thumbs.db
 .DS_Store
+/README.md
+/ARCHITECTURE.md
+/DEMO_SCRIPT.md
+/evidence/
